@@ -275,6 +275,8 @@ const putRealmSettings = async (token, kcAdminUrl) => {
     body: JSON.stringify({
       loginWithEmailAllowed: false,
       duplicateEmailsAllowed: true,
+      eventsEnabled: true,
+      eventsExpiration: 1209600, //14 days
     }),
   });
 
